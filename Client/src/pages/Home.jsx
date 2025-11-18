@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useMemo, useState } from "react";
 
-const API_BASE_URL = "http://localhost:5000";
+const API_BASE_URL = "https://testdeployment-production-90e1.up.railway.app";
 
 function Home() {
   const [users, setUsers] = useState([]);
